@@ -117,3 +117,12 @@ O script confirma que cada feed responde por HTTPS e que os 3 episódios mais re
 ## Pedidos de remoção
 
 Se é responsável por um destes programas e quer que seja retirado, abra um *issue* neste repositório. O programa é removido do catálogo sem mais perguntas.
+
+## Rádios em direto (`radios.json`)
+
+Só para a versão de uso pessoal da app. São endereços públicos das emissões, lidos diretamente do servidor de cada rádio; não há logos nem áudio guardado aqui.
+
+- A lista escreve-se à mão em `radios-fonte.txt`, por grupos (nacionais, temáticas, regiões e só na internet).
+- `python3 radios.py` ouve cada endereço uns segundos e escreve o `radios.json` só com as que têm som. Com `--testar` só mostra o resultado.
+- Só entram endereços HTTPS. Os que usam uma porta fora do comum e não se conseguem ouvir do sítio onde o script corre entram se o diretório público radio-browser.info os tiver ouvido na última verificação.
+- Formato: `{"versao": 1, "atualizado": "AAAA-MM-DD", "grupos": [{"id", "nome", "radios": [{"id", "nome", "local", "audio"}]}]}`. O `local` é opcional. O `id` sai do nome e é o que a app guarda nos favoritos: mudar o nome de uma rádio tira-a dos favoritos.
