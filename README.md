@@ -106,6 +106,8 @@ python3 verificar.py catalogo-pessoal.json
 
 Versão de 2027-01-01: 406 programas de 7 fontes, todos verificados; 134 com episódios nos últimos 90 dias.
 
+Além da RTP, tem a fonte `independentes` (tipo `internet`), escrita à mão: podcasts fora das rádios e dos jornais. Um canal do YouTube entra com o feed público dele (`https://www.youtube.com/feeds/videos.xml?channel_id=…`) e o id `yt-<canal>`; os três scripts acima só sabem ler RSS, por isso o `ultimo` destes escreve-se à mão. As apps antigas ignoram o tipo `internet`.
+
 ## Verificar o catálogo
 
 ```

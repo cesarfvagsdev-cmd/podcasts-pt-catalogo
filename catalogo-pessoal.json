@@ -4676,6 +4676,74 @@
           ]
         }
       ]
+    },
+    {
+      "id": "independentes",
+      "nome": "Independentes",
+      "tipo": "internet",
+      "programas": [
+        {
+          "id": "falsos-lentos",
+          "nome": "Falsos Lentos",
+          "categoria": "Desporto",
+          "feed": "https://feeds.soundcloud.com/users/soundcloud:users:942844489/sounds.rss",
+          "capa": "https://i1.sndcdn.com/avatars-R65jP6KELkwI8lDC-duN8pQ-original.jpg",
+          "grupo": "desporto",
+          "ultimo": "2026-12-28",
+          "descricao": "Podcast sobre futebol, com humor."
+        },
+        {
+          "id": "cubinho",
+          "nome": "Cubinho",
+          "categoria": "Humor",
+          "feed": "https://anchor.fm/s/8e11a8d0/podcast/rss",
+          "capa": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/23735220/23735220-1730214957267-bd08c596a7499.jpg",
+          "grupo": "humor",
+          "ultimo": "2026-12-30",
+          "descricao": "O podcast do coletivo CUBO.",
+          "pessoas": [
+            "António Azevedo Coutinho",
+            "Ricardo Maria",
+            "Vítor Sá"
+          ]
+        },
+        {
+          "id": "yt-UCQ2IleutNd89c9F-LjrwwwQ",
+          "nome": "Diogo Batáguas",
+          "categoria": "Humor",
+          "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQ2IleutNd89c9F-LjrwwwQ",
+          "grupo": "humor",
+          "ultimo": "2027-01-01",
+          "descricao": "Conteúdo do Batáguas e Quero Lá Saber, no YouTube.",
+          "pessoas": [
+            "Diogo Batáguas"
+          ]
+        },
+        {
+          "id": "yt-UCdwnX--pQjlJSrqJLxni35g",
+          "nome": "RESET",
+          "categoria": "Humor",
+          "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdwnX--pQjlJSrqJLxni35g",
+          "grupo": "humor",
+          "ultimo": "2026-12-13",
+          "descricao": "Mariana Cabral conversa sobre fracassos, no YouTube.",
+          "pessoas": [
+            "Mariana Cabral"
+          ]
+        },
+        {
+          "id": "yt-UCQB5g-ky8eFqFnV8PtKCJcA",
+          "nome": "Maluco Beleza",
+          "categoria": "Humor",
+          "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQB5g-ky8eFqFnV8PtKCJcA",
+          "grupo": "humor",
+          "ultimo": "2024-09-09",
+          "descricao": "O canal de Rui Unas no YouTube.",
+          "pessoas": [
+            "Rui Unas"
+          ]
+        }
+      ]
     }
   ]
 }
