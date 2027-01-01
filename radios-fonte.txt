@@ -1,0 +1,389 @@
+# Lista das rádios em direto, escrita à mão. O radios.py lê-a, testa cada
+# endereço e escreve o radios.json.
+#
+# nome | localidade | endereço
+# Atalhos: c:N = centova.radio.com.pt/proxy/N · r:N = sp0.redeaudio.com/N
+#          j:N, j2:N, j3:N = radios.justweb.pt/N (radios2, radios3)
+#          s:N = audio.serv.pt/N · z:X = stream.zeno.fm/X
+#          t:X = Triton (RFM, Renascença…) · b:X, y:X = Bauer (Comercial, M80…)
+#          rtp:X = RTP · p:X = rs2.ptservidor.com/proxy/X
+
+[nacionais] Nacionais
+Antena 1 | | rtp:antena180a
+Antena 2 | | rtp:antena280a
+Antena 3 | | rtp:antena380a
+Rádio Comercial | | b:comercial
+RFM | | t:RFMAAC
+Renascença | | t:RADIO_RENASCENCAAAC
+TSF | | https://tsfdirecto.tsf.pt/tsfdirecto.aac
+Rádio Observador | | t:OBSERVADORAAC
+M80 | | b:m80
+Cidade FM | | b:cidade
+Mega Hits | | t:MEGA_HITSAAC
+Smooth FM | | b:smooth
+CMR, Correio da Manhã Rádio | | https://emdireto.cmradio.pt/audio2/output-stream_1.m3u8
+Rádio Maria Portugal | | https://dreamsiteradiocp5.com/proxy/rmportugal1?mp=/stream
+RTP Mundo | | rtp:rdpint80a
+RTP África | | rtp:rdpafrica80a
+
+[tematicas] Temáticas
+Antena 1 Fado | | rtp:antena1fado80a
+Antena 1 Lusitânia | | rtp:lusitania80a
+Antena 2 Jazzin | | rtp:antena2jazzin80a
+Antena 2 Ópera | | rtp:antena2opera80a
+Rádio Zig Zag | | rtp:zigzag80a
+Batida FM | | b:batidafm
+Comercial Rock | | y:rcrock
+Comercial Dance | | b:rcdance
+Comercial By Night | | b:rcsoft
+Comercial One Hit Wonders | | b:rchit
+Comercial Kids | | b:rckids
+Comercial Portugal | | b:rctuga
+Comercial Brasil | | b:rcbrasil
+Comercial Anos 90 | | b:rcbest90
+Comercial 2000 | | b:rcbest2000
+Comercial Natal | | b:rcxmas
+Comercial Santos Populares | | y:rcsantos
+Cidade Hip Hop | | b:cidhiphop
+Cidade Latina | | b:cidlatina
+Cidade Funk | | y:cidfunkbr
+M80 Anos 60 | | b:m8060
+M80 Anos 70 | | b:m8070
+M80 Anos 80 | | y:m8080
+M80 Anos 90 | | y:m8090
+M80 Anos 2000 | | y:m802000
+M80 Baladas | | b:m80ballads
+M80 Brasil | | y:m80brasil
+M80 Dance | | b:m80dance
+M80 Disco | | y:m80disco
+M80 Indie | | b:m80indie
+M80 Nacional | | b:m80nacional
+M80 Natal | | y:m80natal
+M80 Pop | | b:m80pop
+M80 Rock | | y:m80rock
+M80 Soul | | b:m80soul
+M80 Top One | | y:m80topone
+Smooth Blues | | y:smoblues
+Smooth Bossa Nova | | y:smobossa
+Smooth Classic Soul | | y:smooth_classic_soul
+Smooth Cool | | y:smocool
+Smooth Covers | | y:smooth_covers
+Smooth Fusion | | y:smooth_fusion
+Smooth Jazz | | y:smojazz
+Smooth New Soul | | y:smooth_new_soul
+Smooth Soul | | y:smoothsoul
+Smooth Vocal Jazz | | y:smovocaljazz
+RFM Oceano Pacífico | | t:OCEANPACIFICAAC
+RFM Anos 80 | | t:GR80SRFMAAC
+RFM Anos 90 | | t:RFM_90SAAC
+RFM Anos 2000 | | t:livestreamAAC
+RFM Dance It | | t:DANCEONTHEFLOORAAC
+RFM Jazzy | | t:RFM_JAZZYAAC
+RFM Latinas | | t:RFM_LATINASAAC
+RFM Novas | | t:RFM_FRESCASAAC
+RFM Rocks | | t:RFMONTHEROCKAAC
+RFM Toca Portugal | | t:RFM_PORTUGALAAC
+Benfica FM | | https://default.benficaplay.cdn.videokit.cloud/out/v1/benficaplay-default/benficaplay_benficaplay-radio_08de155dbd06_audio/benficaplay_benficaplay-radio_08de155dbd06_hls/benficaplay-radio-hls.m3u8
+GoloFM | | r:8154
+
+[norte] Norte
+Alto Ave | Vieira do Minho | c:517
+Antena Minho | Braga | c:464
+Fama Rádio | Famalicão | https://eu10.fastcast4u.com/famaradio/stream/1/
+Geice FM | Viana do Castelo | https://ec2.yesstreaming.net:3275/stream
+Rádio Afurada | Vila Nova de Gaia | r:9988
+Rádio Alpendorada | Marco de Canaveses | s:9316/stream
+Rádio Alto Minho | Viana do Castelo | https://ec2.yesstreaming.net:3705/stream
+Rádio Ansiães | Carrazeda de Ansiães | c:419
+Rádio Barca | Ponte da Barca | c:483
+Rádio Barcelos | Barcelos | c:563
+Rádio Brigantia | Bragança | c:491
+Rádio Caminha | Caminha | r:9918
+Rádio Cávado | Barcelos | https://stream.azfm.com/radiocavado
+Rádio Cidade Hoje | Famalicão | c:119
+Rádio Clube de Penafiel | Penafiel | c:476
+Rádio Estrelas do Norte | | r:8122
+Rádio Felgueiras | Felgueiras | c:459
+Rádio Fundação | Guimarães | j2:8092
+Rádio Montalegre | Montalegre | c:566
+Rádio Nova | Porto | c:528
+Rádio Nova Era | Porto | c:478
+Rádio Nove3cinco | Braga | c:522
+Rádio Onda Livre | Macedo de Cavaleiros | c:572
+Rádio Onda Viva | Póvoa de Varzim | c:524
+Rádio Ondas do Lima | Ponte de Lima | c:407
+Rádio Popular Afifense | Viana do Castelo | c:471
+Rádio Portuense | Porto | https://player.stmxp.net/proxy/7066
+Rádio Regional, Bragança | Bragança | https://play.radioregional.pt/stream/5/
+Rádio Regional, Chaves | Chaves | https://play.radioregional.pt/stream/4/
+Rádio Regional, Vila Real | Vila Real | https://play.radioregional.pt/stream/3/
+Rádio Terra Quente | Mirandela | c:402
+Rádio Toca a Dançar | Matosinhos | https://sp0.redeaudio.com:7086/stream
+Rádio Torre de Moncorvo | Torre de Moncorvo | c:534
+Rádio Universitária do Minho | Braga | c:558
+Rádio Valdevez | Arcos de Valdevez | c:508
+Rádio Vizela | Vizela | https://proxy-audio.ptisp.com:8100/stream
+Rádio Voz do Marão | Vila Real | j:8016
+Universidade FM | Vila Real | c:405
+
+[centro] Centro
+91FM | Óbidos | r:9878
+97FM Rádio Clube de Pombal | Pombal | c:410
+ABC Portugal | Leiria | c:547
+Alive FM | Sátão | j2:8002
+Antena Livre de Gouveia | Gouveia | c:456
+AVFM | Ovar | https://uk2.streamingpulse.com/ssl/radioavfm
+Bairrada FM | Águeda | r:8274
+Dão Digital | Mangualde | https://nl.digitalrm.pt:8206/stream
+Estação Diária | Viseu | c:430
+Mêda FM | Mêda | c:493
+Paivense FM | Castelo de Paiva | https://paivense.no-ip.info:8080/;stream/1
+Rádio Altitude | Guarda | c:034
+Rádio Benedita FM | Alcobaça | c:446
+Rádio Botaréu | Águeda | r:8272
+Rádio Caima FM | Vale de Cambra | https://stream.azfm.com/azfm
+Rádio Cister | Alcobaça | c:453
+Rádio Clube da Covilhã | Covilhã | c:450
+Rádio Clube da Feira | Santa Maria da Feira | c:544
+Rádio Clube da Pampilhosa | Mealhada | https://sp0.redeaudio.com:10977/stream
+Rádio Clube de Armamar | Armamar | j2:8054
+Rádio Clube de Lamego | Lamego | z:9prct7k8h0hvv
+Rádio Clube do Dão | Viseu | r:8052
+Rádio Condestável | Sertã | c:427
+Rádio Cova da Beira | Fundão | c:467
+Rádio Dom Bosco FM | Lamego | https://stream.streamaudio.de:8000/radio-dom-bosco-fm
+Rádio Dom Fuas | Porto de Mós | https://radiodomfuas.net/stream
+Rádio Douro Nacional | Lamego | r:9796
+Rádio Elmo | Pinhel | c:463
+Rádio Escuro | Vila Nova de Paiva | https://nl.digitalrm.pt:8116/stream
+Rádio F | Guarda | c:579
+Rádio FLUX | Castelo Branco | https://fluxmedia.radioca.st/stream/
+Rádio Foz do Mondego | Figueira da Foz | https://nl.digitalrm.pt:8216/stream
+Rádio Fronteira | Almeida | j2:8074
+Rádio Imagem | Fornos de Algodres | https://sp0.redeaudio.com:10884/stream
+Rádio Jornal do Centro | Viseu | r:9120
+Rádio Lafões FM | São Pedro do Sul | r:9304
+Rádio Limite | Castro Daire | c:408
+Rádio Maiorca | Figueira da Foz | https://nl.digitalrm.pt:8182/stream
+Rádio Monsanto | Idanha-a-Nova | https://s9.yesstreaming.net:9029/stream
+Rádio Montemuro | Cinfães | https://shoutcast.htt.pt:8060/radio.mp3
+Rádio Onda Azul | Viseu | https://ecmanager4.pro-fhi.net:1540/stream
+Rádio Popular de Soure | Soure | https://nl.digitalrm.pt:8072/stream
+Rádio RCI | Viseu | https://nl.digitalrm.pt:8002/stream
+Rádio Regional de Arouca | Arouca | c:485
+Rádio Regional do Centro | Coimbra | https://nl.digitalrm.pt:8030/stream
+Rádio Riba-Távora | Moimenta da Beira | c:542
+Rádio Sintonia Feirense | Santa Maria da Feira | j2:8084
+Rádio Terra Nova | Ílhavo | c:404
+Rádio Universidade de Coimbra | Coimbra | https://stream.ruc.pt/high
+Rádio US Nelas | Nelas | r:8054
+Rádio VFM | Vouzela | https://cast.redewt.net/proxy/vfm/stream
+Rádio Viriato | Viseu | https://smartmedia.stmxp.net/8066/stream
+Rádio Voz da Raia | Penamacor | c:557
+Rádio Voz da Ria | Estarreja | c:541
+Rádio Voz de Tarouca | Tarouca | z:jeaj1r9drchvv
+RDS Aveiro Coimbra | Aveiro | https://s3.yesstreaming.net:7053/stream
+Record FM, Leiria | Leiria | https://nl.digitalrm.pt:8010/stream
+Top FM | Aveiro | j3:8012
+
+[lisboa] Lisboa, Tejo e Setúbal
+Cascais FM, O Rock da Linha | Cascais | https://play.radioregional.pt:8220/stream/2/;/stream.mp3
+Iris FM | Benavente | j3:8002
+Rádio Quinta do Conde | Sesimbra | r:8100
+Rádio Amália | Lisboa | c:496
+Rádio Antena Livre | Abrantes | c:571
+Rádio Atalaia | Lisboa | https://mpc.my-control-panel.eu/stream/radioatalaia
+Rádio Bonfim | Santarém | https://stream2.soundflux.eu/8438/stream
+Rádio Clube da Lourinhã | Lourinhã | https://sp0.redeaudio.com:10975/stream
+Rádio Clube de Colares | Sintra | https://rs3.ptservidor.net/8012/live
+Rádio Clube de Grândola | Grândola | c:474
+Rádio do Concelho de Mafra | Mafra | c:551
+Rádio Hertz | Tomar | j2:8042
+Rádio Jornal de Setúbal | Setúbal | c:421
+Rádio Marginal | Lisboa | c:499
+Rádio Marinhais | Salvaterra de Magos | j:8026
+Rádio Médio Tejo | Abrantes | https://stream.expandenarrativa.pt/radio
+Rádio MEO Music | Lisboa | c:495
+Rádio Orbital | Lisboa | c:401
+Rádio Oxigénio | Lisboa | https://proic1.evspt.com/oxigenio_aac
+Rádio Radar | Lisboa | https://proic1.evspt.com/radar_aac
+Rádio Sines | Sines | r:9580
+Rádio TDS, Telefonia do Sul | Alcácer do Sal | r:9150
+Rádio Ultra FM | Lisboa | c:506
+Rádio Vida FM | Lisboa | c:482
+Rádio Voz de Alenquer | Alenquer | https://ec2.yesstreaming.net:3735/stream
+Rádio Voz do Sorraia | Coruche | c:511
+RCA Ribatejo | Santarém | https://stream2.soundflux.eu/8430/stream
+RCS | Sintra | c:445
+RDS | Setúbal | https://s9.yesstreaming.net:7070/stream
+RDS Oeste | Lisboa | https://s9.yesstreaming.net:9033/stream
+RES FM | Santarém | https://stream2.soundflux.eu/8440/stream
+Sesimbra FM | Sesimbra | c:444
+SuperFM | | https://play.radioregional.pt:8210/stream/2/;/stream.mp3
+Tejo Rádio Jornal | Santarém | c:531
+Torres Novas FM | Torres Novas | c:475
+
+[alentejo] Alentejo
+Diana FM | Évora | c:460
+Rádio Borba | Borba | c:578
+Rádio Campanário | Vila Viçosa | p:campanario
+Rádio Campo Maior | Campo Maior | j2:8064
+Rádio Castrense | Castro Verde | c:431
+Rádio Corval Alentejo | Reguengos de Monsaraz | c:184
+Rádio Elvas | Elvas | j2:8066
+Rádio Granada FM | Vendas Novas | c:549
+Rádio Internacional de Odemira | Odemira | https://hts02.brascast.com:10476/live
+Rádio Mértola | Mértola | https://is.ntradio.pt/radiomer
+Rádio Nova Antena | Montemor-o-Novo | j2:8068
+Rádio Pax | Beja | c:484
+Rádio Planície | Moura | p:sebsoced
+Rádio Portalegre | Portalegre | c:492
+Rádio Telefonia do Alentejo | Évora | https://nl.digitalrm.pt:8046/stream
+Rádio Vidigueira | Vidigueira | c:567
+Rádio Voz da Planície | Beja | p:vozdapla
+Singa FM | Ferreira do Alentejo | c:487
+TLA Rádio | Aljustrel | c:545
+
+[algarve] Algarve
+Alvor FM | Portimão | c:469
+Cool FM | Albufeira | https://cool-fm.link/listen/stream/live.mp3
+Go Algarve Radio | | https://eu4.fastcast4u.com/proxy/goalgarveradio1/stream
+Rádio Gilão | Tavira | c:440
+Rádio Horizonte Algarve | Tavira | c:458
+Rádio Lagoa | Lagoa | c:488
+Rádio Portimão | Portimão | r:9440
+RDS Algarve | Faro | https://s9.yesstreaming.net:9070/stream
+Record FM, Algarve | | https://nl.digitalrm.pt:8020/stream
+RUA FM, Rádio Universitária do Algarve | Faro | c:037
+Total FM | Faro | https://eu57-sonic.instainternet.com/8068/stream
+
+[acores] Açores
+Antena 1 Açores | | rtp:antena1acores80a
+Antena Nove | Faial | c:565
+Rádio Atlântida | São Miguel | https://cast1.lunabroadcasting.net/listen/atlantida/radio.mp3
+Rádio Azores High | | r:8062
+Rádio Clube Asas do Atlântico | Santa Maria | c:538
+Rádio Clube de Angra | Terceira | https://nl.digitalrm.pt:8104/stream
+Rádio de São Miguel | São Miguel | https://nl.digitalrm.pt:8140/stream
+Rádio Faial | Faial | https://rs2.ptservidor.com/proxy/ruimanue/live
+Rádio Horizonte Açores | Terceira | https://horizonte-radiohorizonte.radioca.st/stream
+Rádio Pico | Pico | c:420
+TSF Açores | | c:243
+
+[madeira] Madeira
+Antena 1 Madeira | | rtp:antena1madeira80a
+Antena 3 Madeira | | rtp:antena3madeira80a
+Posto Emissor do Funchal, canal 1 | Funchal | c:422
+Posto Emissor do Funchal, canal 2 | Funchal | c:426
+Rádio Calheta | Calheta | https://player.radiocalheta.pt/listen/radiocalheta/live
+Rádio Clube Alt | | https://radio.casiv.pt/8028/stream.mp3
+Rádio Clube Madeira | | s:8020/stream.mp3
+Rádio Festival Madeira | | s:8012/stream.mp3
+Rádio JM | Funchal | j3:8014
+Rádio Palmeira | | s:8018/stream.mp3
+Rádio Popular da Madeira | Câmara de Lobos | s:8008/stream.mp3
+Rádio Praia | Porto Santo | c:548
+Rádio Sol Madeira | | s:8010/stream.mp3
+Rádio Zarco | | s:8014/stream.mp3
+TSF Madeira | Funchal | c:470
+
+[internet] Só na internet
+76.8 Oceano Pacífico | | https://cp-1.owh.radio.br/listen/owh_s35225/radio-mp3
+80 Rock | | https://rs2.ptservidor.com:2199/proxy/febrites?mp=/stream
+Açúcar FM | | r:8066
+AfroBeat Radio | | https://smartmedia.stmxp.net/8068/stream
+Alternativa Rádio | | r:9870
+Cantinho dos Emigrantes | | https://cast.redewt.net:9825/stream
+Classic Rock Portugal | | https://online.classicrock.pt/stream
+Costa Verde Radio | | https://sonic1.transmissaodigital.com/8062/stream
+Dance Mix Radio | | z:0tc6vdd57p8uv
+ESR, East Side Radio | Lisboa | https://ice.ether.esr.li/esr-ch1.aac
+Everything Is New | | https://proic1.redeaudio.com/ein
+Évora Flash | | https://stream3.svrdedicado.org/8212/stream
+Europa Web Rádio | | p:jose1238
+Futura, Rádio de Autor | Lisboa | https://s4.radio.co/s7e7b6c165/listen
+Hip Hop Rádio | | https://hiphopradio.pt/stream/index.php
+Luna FM Latino | | https://cast1.lunabroadcasting.net/hls/lunalatina/aac_hifi.m3u8
+Lusophonica | | https://stream.radiojar.com/dxkmh6hv1f8uv
+MetalON, The Heavy | | https://radiometalon.com/radio/8000/radio.mp3
+MetalON, The Brutal | | https://radiometalon.com/listen/radio_metal_on_the_brutal/radio.mp3
+MetalON, The Thrasher | | https://radiometalon.com/listen/radio_metal_on_the_thrasher/radio.mp3
+MetalON, Toxic | | https://radiometalon.com/listen/radio_metal_on_toxic/radio.mp3
+MFM | Porto | j:8074
+MRR, Manitu Rock Radio | | https://radio.streemlion.com:4515/stream
+NiTfm | | r:8028
+Noite FM | | https://servidor.noite.pt:9002/stream
+NTR, Network Radio | | https://is.ntradio.pt/ntr
+ON FM | | https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
+Portugal é uma Paixão | | https://listen.radioking.com/radio/158983/stream/199828
+Pousaflores Rádio | | https://listen.nobexradio.com/station_pousafloresrdio
+R80 | | https://cast1.lunabroadcasting.net/listen/r80/radio.mp3
+Radialistas de Viseu | Viseu | z:77r7ufhaz98uv
+Rádio Agita | | https://listen.radioking.com/radio/505570/stream/563098
+Rádio Amor Portugal | | https://stream.radioamorportugal.com:8443/rap.mp3
+Rádio Blog | | https://usa15.fastcast4u.com/proxy/radioblog?mp=/1
+Rádio Braga | Braga | z:msb59desrp8uv
+Rádio Canal FM | | c:466
+Rádio Cantinho da Madeira | | https://servidor16-3.brlogic.com:7150/live
+Rádio Canto da Música Portuguesa | | https://server.vendaslotus.pt/8024/stream
+Rádio Despertar | | z:fx5n4m0xkwzuv
+Rádio do Folclore Português | | https://sonic.servsonic.com/8012/stream
+Rádio DRAFT | | https://eu8.fastcast4u.com/proxy/radiodraft/stream
+Rádio Echo Portugal | | z:s9bwyczq6tzuv
+Rádio EnterMedia | | https://radio.radioentermedia.com/listen/entermedia/radio.mp3
+Rádio Estrela do Minho | | https://iguana.tejo.pro/8020/stream
+Rádio Fado de Coimbra | Coimbra | https://nl.digitalrm.pt:8048/stream
+Rádio Fixe | | z:alysf0nfgirvv
+Rádio Folclore Portugal | | https://sonic.servsonic.com:7002/stream
+Rádio Freguesia de Belém | Lisboa | https://s2.radio.co/s0ddea4a53/listen
+Rádio Genial | | https://emissao.radiogenial.com/ao-vivo.mp3
+Rádio Ideias | | https://is.ntradio.pt/ideias
+Rádio Jornal FM | | j:8032
+Rádio Linear | | https://nl.digitalrm.pt:8184/stream
+Rádio Lumena | | https://rs2.ptservidor.com/proxy/cooperat1?mp=/stream
+Rádio Manchete | | j:8008
+Rádio Melodias de Amor | | https://sonicpanel.oficialserver.com/8020/stream
+Rádio Miúdos | | https://s5.radio.co/s9c516a065/listen
+Rádio Monte Carmelo | | p:ordemdos
+Rádio Motard FM | | r:8096
+Rádio Movimento | | https://stream.rcast.net/61025
+Rádio Mundial FM | | r:8164
+Rádio Musgo | | https://stream.radiomusgo.com/main
+Rádio Música do Coração | | https://server.vendaslotus.pt/8014/stream
+Rádio NoAr | | j:8034
+Rádio OnBouge | | https://onbouge.eu/flux/onbouge-pt.mp3
+Rádio Ovos Moles | Aveiro | r:9330
+Rádio Palavra Antiga | | https://radio.palavraantiga.org/listen/palavraantiga/radio.mp3
+Rádio Perlépia | | https://radio.nitro-server.uk/listen/rdioperlpia/radio.mp3
+Rádio Pop Lusa | | z:c6cpwp17n0quv
+Rádio Portugal News FM | | z:7h57ce07ec9uv
+Rádio Quântica | Lisboa | https://libretime.radioquantica.com/main.mp3
+Rádio RCP-VAR | França | https://sonic.servsonic.com/8028/stream
+Rádio Regional | | https://play.radioregional.pt/stream/1/
+Rádio Saudade | | https://nl.digitalrm.pt:8068/stream
+Rádio Sempre Alegre | | https://stream.zenolive.com/af3em5gbm0quv
+Rádio Sénior da Pampilhosa | | r:8198
+Rádio Sonho Lindo | | https://tonyvendas.top/8506/stream
+Rádio Sons de Casa | | https://eu8.fastcast4u.com/proxy/jotajss?mp=/1
+Rádio Surpresa | Aveiro | z:plbns1nfuhavv
+Rádio Tágide | | https://azuracast.rhoster.pt/listen/radio_tagide/radio.mp3
+Rádio The Mic 707 | | https://cp-1.owh.radio.br/listen/owh_s35813/radio-mp3
+Rádio Top Love | | https://sp0.redeaudio.com/radiotoplove24/stream
+Rádio TugaNet | | https://ssl.stmxp.net:8006/stream
+Rádio União | | r:8204
+Rádio XL FM | | j:8002
+RDS Fado | | https://s9.yesstreaming.net:9058/stream
+RDS Popular | | https://s9.yesstreaming.net:9062/stream
+RDS Romântica | | https://s9.yesstreaming.net:9066/stream
+Recanto da Dama | | https://sonic.servsonic.com/8036/stream
+REWIND 2000's | Lisboa | https://2000.streeemer.com/listen/2000s/radio.aac
+Rock Pirata | | https://radio.softshell-octatonic.ts.net/stream
+Sempre NoAr | Viseu | z:x6s194sq4ehvv
+The VIBE | Castelo Branco | https://radio.vibe.pt/stream
+TugaFM | | z:sy89zzvs0rquv
+Web Rádio Apollo | Viseu | https://smartmedia.stmxp.net/8048/stream
+Web Rádio Figueiró | | p:orlando
+Web Rádio Portugal Online | | r:9838
+Web Rádio Voz de Queimada | Armamar | https://spaudio.servers.pt/8010/stream
+Wonder 80's | Lisboa | https://80.streeemer.com/listen/80s/radio.mp3
+YÉYÉ Rádio | | https://s4.radio.co/s32bfb521e/listen

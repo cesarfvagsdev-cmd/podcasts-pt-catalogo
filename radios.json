@@ -1,0 +1,2028 @@
+{
+ "versao": 1,
+ "atualizado": "2027-01-01",
+ "grupos": [
+  {
+   "id": "nacionais",
+   "nome": "Nacionais",
+   "radios": [
+    {
+     "id": "antena-1",
+     "nome": "Antena 1",
+     "audio": "https://radiocast.rtp.pt/antena180a.mp3"
+    },
+    {
+     "id": "antena-2",
+     "nome": "Antena 2",
+     "audio": "https://radiocast.rtp.pt/antena280a.mp3"
+    },
+    {
+     "id": "antena-3",
+     "nome": "Antena 3",
+     "audio": "https://radiocast.rtp.pt/antena380a.mp3"
+    },
+    {
+     "id": "radio-comercial",
+     "nome": "Rádio Comercial",
+     "audio": "https://stream-icy.bauermedia.pt/comercial.aac"
+    },
+    {
+     "id": "rfm",
+     "nome": "RFM",
+     "audio": "https://playerservices.streamtheworld.com/api/livestream-redirect/RFMAAC.aac"
+    },
+    {
+     "id": "renascenca",
+     "nome": "Renascença",
+     "audio": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCAAAC.aac"
+    },
+    {
+     "id": "tsf",
+     "nome": "TSF",
+     "audio": "https://tsfdirecto.tsf.pt/tsfdirecto.aac"
+    },
+    {
+     "id": "radio-observador",
+     "nome": "Rádio Observador",
+     "audio": "https://playerservices.streamtheworld.com/api/livestream-redirect/OBSERVADORAAC.aac"
+    },
+    {
+     "id": "m80",
+     "nome": "M80",
+     "audio": "https://stream-icy.bauermedia.pt/m80.aac"
+    },
+    {
+     "id": "cidade-fm",
+     "nome": "Cidade FM",
+     "audio": "https://stream-icy.bauermedia.pt/cidade.aac"
+    },
+    {
+     "id": "mega-hits",
+     "nome": "Mega Hits",
+     "audio": "https://playerservices.streamtheworld.com/api/livestream-redirect/MEGA_HITSAAC.aac"
+    },
+    {
+     "id": "smooth-fm",
+     "nome": "Smooth FM",
+     "audio": "https://stream-icy.bauermedia.pt/smooth.aac"
+    },
+    {
+     "id": "cmr-correio-da-manha-radio",
+     "nome": "CMR, Correio da Manhã Rádio",
+     "audio": "https://emdireto.cmradio.pt/audio2/output-stream_1.m3u8"
+    },
+    {
+     "id": "radio-maria-portugal",
+     "nome": "Rádio Maria Portugal",
+     "audio": "https://dreamsiteradiocp5.com/proxy/rmportugal1?mp=/stream"
+    },
+    {
+     "id": "rtp-mundo",
+     "nome": "RTP Mundo",
+     "audio": "https://radiocast.rtp.pt/rdpint80a.mp3"
+    },
+    {
+     "id": "rtp-africa",
+     "nome": "RTP África",
+     "audio": "https://radiocast.rtp.pt/rdpafrica80a.mp3"
+    }
+   ]
+  },
+  {
+   "id": "tematicas",
+   "nome": "Temáticas",
+   "radios": [
+    {
+     "id": "antena-1-fado",
+     "nome": "Antena 1 Fado",
+     "audio": "https://radiocast.rtp.pt/antena1fado80a.mp3"
+    },
+    {
+     "id": "antena-1-lusitania",
+     "nome": "Antena 1 Lusitânia",
+     "audio": "https://radiocast.rtp.pt/lusitania80a.mp3"
+    },
+    {
+     "id": "antena-2-jazzin",
+     "nome": "Antena 2 Jazzin",
+     "audio": "https://radiocast.rtp.pt/antena2jazzin80a.mp3"
+    },
+    {
+     "id": "antena-2-opera",
+     "nome": "Antena 2 Ópera",
+     "audio": "https://radiocast.rtp.pt/antena2opera80a.mp3"
+    },
+    {
+     "id": "radio-zig-zag",
+     "nome": "Rádio Zig Zag",
+     "audio": "https://radiocast.rtp.pt/zigzag80a.mp3"
+    },
+    {
+     "id": "batida-fm",
+     "nome": "Batida FM",
+     "audio": "https://stream-icy.bauermedia.pt/batidafm.aac"
+    },
+    {
+     "id": "comercial-rock",
+     "nome": "Comercial Rock",
+     "audio": "https://stream-icy.rayo.pt/rcrock.aac"
+    },
+    {
+     "id": "comercial-dance",
+     "nome": "Comercial Dance",
+     "audio": "https://stream-icy.bauermedia.pt/rcdance.aac"
+    },
+    {
+     "id": "comercial-by-night",
+     "nome": "Comercial By Night",
+     "audio": "https://stream-icy.bauermedia.pt/rcsoft.aac"
+    },
+    {
+     "id": "comercial-one-hit-wonders",
+     "nome": "Comercial One Hit Wonders",
+     "audio": "https://stream-icy.bauermedia.pt/rchit.aac"
+    },
+    {
+     "id": "comercial-kids",
+     "nome": "Comercial Kids",
+     "audio": "https://stream-icy.bauermedia.pt/rckids.aac"
+    },
+    {
+     "id": "comercial-portugal",
+     "nome": "Comercial Portugal",
+     "audio": "https://stream-icy.bauermedia.pt/rctuga.aac"
+    },
+    {
+     "id": "comercial-brasil",
+     "nome": "Comercial Brasil",
+     "audio": "https://stream-icy.bauermedia.pt/rcbrasil.aac"
+    },
+    {
+     "id": "comercial-anos-90",
+     "nome": "Comercial Anos 90",
+     "audio": "https://stream-icy.bauermedia.pt/rcbest90.aac"
+    },
+    {
+     "id": "comercial-2000",
+     "nome": "Comercial 2000",
+     "audio": "https://stream-icy.bauermedia.pt/rcbest2000.aac"
+    },
+    {
+     "id": "comercial-natal",
+     "nome": "Comercial Natal",
+     "audio": "https://stream-icy.bauermedia.pt/rcxmas.aac"
+    },
+    {
+     "id": "comercial-santos-populares",
+     "nome": "Comercial Santos Populares",
+     "audio": "https://stream-icy.rayo.pt/rcsantos.aac"
+    },
+    {
+     "id": "cidade-hip-hop",
+     "nome": "Cidade Hip Hop",
+     "audio": "https://stream-icy.bauermedia.pt/cidhiphop.aac"
+    },
+    {
+     "id": "cidade-latina",
+     "nome": "Cidade Latina",
+     "audio": "https://stream-icy.bauermedia.pt/cidlatina.aac"
+    },
+    {
+     "id": "cidade-funk",
+     "nome": "Cidade Funk",
+     "audio": "https://stream-icy.rayo.pt/cidfunkbr.aac"
+    },
+    {
+     "id": "m80-anos-60",
+     "nome": "M80 Anos 60",
+     "audio": "https://stream-icy.bauermedia.pt/m8060.aac"
+    },
+    {
+     "id": "m80-anos-70",
+     "nome": "M80 Anos 70",
+     "audio": "https://stream-icy.bauermedia.pt/m8070.aac"
+    },
+    {
+     "id": "m80-anos-80",
+     "nome": "M80 Anos 80",
+     "audio": "https://stream-icy.rayo.pt/m8080.aac"
+    },
+    {
+     "id": "m80-anos-90",
+     "nome": "M80 Anos 90",
+     "audio": "https://stream-icy.rayo.pt/m8090.aac"
+    },
+    {
+     "id": "m80-anos-2000",
+     "nome": "M80 Anos 2000",
+     "audio": "https://stream-icy.rayo.pt/m802000.aac"
+    },
+    {
+     "id": "m80-baladas",
+     "nome": "M80 Baladas",
+     "audio": "https://stream-icy.bauermedia.pt/m80ballads.aac"
+    },
+    {
+     "id": "m80-brasil",
+     "nome": "M80 Brasil",
+     "audio": "https://stream-icy.rayo.pt/m80brasil.aac"
+    },
+    {
+     "id": "m80-dance",
+     "nome": "M80 Dance",
+     "audio": "https://stream-icy.bauermedia.pt/m80dance.aac"
+    },
+    {
+     "id": "m80-disco",
+     "nome": "M80 Disco",
+     "audio": "https://stream-icy.rayo.pt/m80disco.aac"
+    },
+    {
+     "id": "m80-indie",
+     "nome": "M80 Indie",
+     "audio": "https://stream-icy.bauermedia.pt/m80indie.aac"
+    },
+    {
+     "id": "m80-nacional",
+     "nome": "M80 Nacional",
+     "audio": "https://stream-icy.bauermedia.pt/m80nacional.aac"
+    },
+    {
+     "id": "m80-natal",
+     "nome": "M80 Natal",
+     "audio": "https://stream-icy.rayo.pt/m80natal.aac"
+    },
+    {
+     "id": "m80-pop",
+     "nome": "M80 Pop",
+     "audio": "https://stream-icy.bauermedia.pt/m80pop.aac"
+    },
+    {
+     "id": "m80-rock",
+     "nome": "M80 Rock",
+     "audio": "https://stream-icy.rayo.pt/m80rock.aac"
+    },
+    {
+     "id": "m80-soul",
+     "nome": "M80 Soul",
+     "audio": "https://stream-icy.bauermedia.pt/m80soul.aac"
+    },
+    {
+     "id": "m80-top-one",
+     "nome": "M80 Top One",
+     "audio": "https://stream-icy.rayo.pt/m80topone.aac"
+    },
+    {
+     "id": "smooth-blues",
+     "nome": "Smooth Blues",
+     "audio": "https://stream-icy.rayo.pt/smoblues.aac"
+    },
+    {
+     "id": "smooth-bossa-nova",
+     "nome": "Smooth Bossa Nova",
+     "audio": "https://stream-icy.rayo.pt/smobossa.aac"
+    },
+    {
+     "id": "smooth-classic-soul",
+     "nome": "Smooth Classic Soul",
+     "audio": "https://stream-icy.rayo.pt/smooth_classic_soul.aac"
+    },
+    {
+     "id": "smooth-cool",
+     "nome": "Smooth Cool",
+     "audio": "https://stream-icy.rayo.pt/smocool.aac"
+    },
+    {
+     "id": "smooth-covers",
+     "nome": "Smooth Covers",
+     "audio": "https://stream-icy.rayo.pt/smooth_covers.aac"
+    },
+    {
+     "id": "smooth-fusion",
+     "nome": "Smooth Fusion",
+     "audio": "https://stream-icy.rayo.pt/smooth_fusion.aac"
+    },
+    {
+     "id": "smooth-jazz",
+     "nome": "Smooth Jazz",
+     "audio": "https://stream-icy.rayo.pt/smojazz.aac"
+    },
+    {
+     "id": "smooth-new-soul",
+     "nome": "Smooth New Soul",
+     "audio": "https://stream-icy.rayo.pt/smooth_new_soul.aac"
+    },
+    {
+     "id": "smooth-soul",
+     "nome": "Smooth Soul",
+     "audio": "https://stream-icy.rayo.pt/smoothsoul.aac"
+    },
+    {
+     "id": "smooth-vocal-jazz",
+     "nome": "Smooth Vocal Jazz",
+     "audio": "https://stream-icy.rayo.pt/smovocaljazz.aac"
+    },
+    {
+     "id": "rfm-oceano-pacifico",
+     "nome": "RFM Oceano Pacífico",
+     "audio": "https://playerservices.streamtheworld.com/api/livestream-redirect/OCEANPACIFICAAC.aac"
+    },
+    {
+     "id": "rfm-anos-80",
+     "nome": "RFM Anos 80",
+     "audio": "https://playerservices.streamtheworld.com/api/livestream-redirect/GR80SRFMAAC.aac"
+    },
+    {
+     "id": "rfm-anos-90",
+     "nome": "RFM Anos 90",
+     "audio": "https://playerservices.streamtheworld.com/api/livestream-redirect/RFM_90SAAC.aac"
+    },
+    {
+     "id": "rfm-anos-2000",
+     "nome": "RFM Anos 2000",
+     "audio": "https://playerservices.streamtheworld.com/api/livestream-redirect/livestreamAAC.aac"
+    },
+    {
+     "id": "rfm-dance-it",
+     "nome": "RFM Dance It",
+     "audio": "https://playerservices.streamtheworld.com/api/livestream-redirect/DANCEONTHEFLOORAAC.aac"
+    },
+    {
+     "id": "rfm-jazzy",
+     "nome": "RFM Jazzy",
+     "audio": "https://playerservices.streamtheworld.com/api/livestream-redirect/RFM_JAZZYAAC.aac"
+    },
+    {
+     "id": "rfm-latinas",
+     "nome": "RFM Latinas",
+     "audio": "https://playerservices.streamtheworld.com/api/livestream-redirect/RFM_LATINASAAC.aac"
+    },
+    {
+     "id": "rfm-novas",
+     "nome": "RFM Novas",
+     "audio": "https://playerservices.streamtheworld.com/api/livestream-redirect/RFM_FRESCASAAC.aac"
+    },
+    {
+     "id": "rfm-rocks",
+     "nome": "RFM Rocks",
+     "audio": "https://playerservices.streamtheworld.com/api/livestream-redirect/RFMONTHEROCKAAC.aac"
+    },
+    {
+     "id": "rfm-toca-portugal",
+     "nome": "RFM Toca Portugal",
+     "audio": "https://playerservices.streamtheworld.com/api/livestream-redirect/RFM_PORTUGALAAC.aac"
+    },
+    {
+     "id": "benfica-fm",
+     "nome": "Benfica FM",
+     "audio": "https://default.benficaplay.cdn.videokit.cloud/out/v1/benficaplay-default/benficaplay_benficaplay-radio_08de155dbd06_audio/benficaplay_benficaplay-radio_08de155dbd06_hls/benficaplay-radio-hls.m3u8"
+    },
+    {
+     "id": "golofm",
+     "nome": "GoloFM",
+     "audio": "https://sp0.redeaudio.com/8154/stream"
+    }
+   ]
+  },
+  {
+   "id": "norte",
+   "nome": "Norte",
+   "radios": [
+    {
+     "id": "alto-ave",
+     "nome": "Alto Ave",
+     "local": "Vieira do Minho",
+     "audio": "https://centova.radio.com.pt/proxy/517?mp=/stream"
+    },
+    {
+     "id": "antena-minho",
+     "nome": "Antena Minho",
+     "local": "Braga",
+     "audio": "https://centova.radio.com.pt/proxy/464?mp=/stream"
+    },
+    {
+     "id": "fama-radio",
+     "nome": "Fama Rádio",
+     "local": "Famalicão",
+     "audio": "https://eu10.fastcast4u.com/famaradio/stream/1/"
+    },
+    {
+     "id": "geice-fm",
+     "nome": "Geice FM",
+     "local": "Viana do Castelo",
+     "audio": "https://ec2.yesstreaming.net:3275/stream"
+    },
+    {
+     "id": "radio-afurada",
+     "nome": "Rádio Afurada",
+     "local": "Vila Nova de Gaia",
+     "audio": "https://sp0.redeaudio.com/9988/stream"
+    },
+    {
+     "id": "radio-alpendorada",
+     "nome": "Rádio Alpendorada",
+     "local": "Marco de Canaveses",
+     "audio": "https://audio.serv.pt/9316/stream"
+    },
+    {
+     "id": "radio-alto-minho",
+     "nome": "Rádio Alto Minho",
+     "local": "Viana do Castelo",
+     "audio": "https://ec2.yesstreaming.net:3705/stream"
+    },
+    {
+     "id": "radio-ansiaes",
+     "nome": "Rádio Ansiães",
+     "local": "Carrazeda de Ansiães",
+     "audio": "https://centova.radio.com.pt/proxy/419?mp=/stream"
+    },
+    {
+     "id": "radio-barca",
+     "nome": "Rádio Barca",
+     "local": "Ponte da Barca",
+     "audio": "https://centova.radio.com.pt/proxy/483?mp=/stream"
+    },
+    {
+     "id": "radio-barcelos",
+     "nome": "Rádio Barcelos",
+     "local": "Barcelos",
+     "audio": "https://centova.radio.com.pt/proxy/563?mp=/stream"
+    },
+    {
+     "id": "radio-brigantia",
+     "nome": "Rádio Brigantia",
+     "local": "Bragança",
+     "audio": "https://centova.radio.com.pt/proxy/491?mp=/stream"
+    },
+    {
+     "id": "radio-caminha",
+     "nome": "Rádio Caminha",
+     "local": "Caminha",
+     "audio": "https://sp0.redeaudio.com/9918/stream"
+    },
+    {
+     "id": "radio-cavado",
+     "nome": "Rádio Cávado",
+     "local": "Barcelos",
+     "audio": "https://stream.azfm.com/radiocavado"
+    },
+    {
+     "id": "radio-cidade-hoje",
+     "nome": "Rádio Cidade Hoje",
+     "local": "Famalicão",
+     "audio": "https://centova.radio.com.pt/proxy/119?mp=/stream"
+    },
+    {
+     "id": "radio-clube-de-penafiel",
+     "nome": "Rádio Clube de Penafiel",
+     "local": "Penafiel",
+     "audio": "https://centova.radio.com.pt/proxy/476?mp=/stream"
+    },
+    {
+     "id": "radio-estrelas-do-norte",
+     "nome": "Rádio Estrelas do Norte",
+     "audio": "https://sp0.redeaudio.com/8122/stream"
+    },
+    {
+     "id": "radio-felgueiras",
+     "nome": "Rádio Felgueiras",
+     "local": "Felgueiras",
+     "audio": "https://centova.radio.com.pt/proxy/459?mp=/stream"
+    },
+    {
+     "id": "radio-fundacao",
+     "nome": "Rádio Fundação",
+     "local": "Guimarães",
+     "audio": "https://radios2.justweb.pt/8092/stream"
+    },
+    {
+     "id": "radio-montalegre",
+     "nome": "Rádio Montalegre",
+     "local": "Montalegre",
+     "audio": "https://centova.radio.com.pt/proxy/566?mp=/stream"
+    },
+    {
+     "id": "radio-nova",
+     "nome": "Rádio Nova",
+     "local": "Porto",
+     "audio": "https://centova.radio.com.pt/proxy/528?mp=/stream"
+    },
+    {
+     "id": "radio-nova-era",
+     "nome": "Rádio Nova Era",
+     "local": "Porto",
+     "audio": "https://centova.radio.com.pt/proxy/478?mp=/stream"
+    },
+    {
+     "id": "radio-nove3cinco",
+     "nome": "Rádio Nove3cinco",
+     "local": "Braga",
+     "audio": "https://centova.radio.com.pt/proxy/522?mp=/stream"
+    },
+    {
+     "id": "radio-onda-livre",
+     "nome": "Rádio Onda Livre",
+     "local": "Macedo de Cavaleiros",
+     "audio": "https://centova.radio.com.pt/proxy/572?mp=/stream"
+    },
+    {
+     "id": "radio-onda-viva",
+     "nome": "Rádio Onda Viva",
+     "local": "Póvoa de Varzim",
+     "audio": "https://centova.radio.com.pt/proxy/524?mp=/stream"
+    },
+    {
+     "id": "radio-ondas-do-lima",
+     "nome": "Rádio Ondas do Lima",
+     "local": "Ponte de Lima",
+     "audio": "https://centova.radio.com.pt/proxy/407?mp=/stream"
+    },
+    {
+     "id": "radio-popular-afifense",
+     "nome": "Rádio Popular Afifense",
+     "local": "Viana do Castelo",
+     "audio": "https://centova.radio.com.pt/proxy/471?mp=/stream"
+    },
+    {
+     "id": "radio-portuense",
+     "nome": "Rádio Portuense",
+     "local": "Porto",
+     "audio": "https://player.stmxp.net/proxy/7066"
+    },
+    {
+     "id": "radio-regional-braganca",
+     "nome": "Rádio Regional, Bragança",
+     "local": "Bragança",
+     "audio": "https://play.radioregional.pt/stream/5/"
+    },
+    {
+     "id": "radio-regional-chaves",
+     "nome": "Rádio Regional, Chaves",
+     "local": "Chaves",
+     "audio": "https://play.radioregional.pt/stream/4/"
+    },
+    {
+     "id": "radio-regional-vila-real",
+     "nome": "Rádio Regional, Vila Real",
+     "local": "Vila Real",
+     "audio": "https://play.radioregional.pt/stream/3/"
+    },
+    {
+     "id": "radio-terra-quente",
+     "nome": "Rádio Terra Quente",
+     "local": "Mirandela",
+     "audio": "https://centova.radio.com.pt/proxy/402?mp=/stream"
+    },
+    {
+     "id": "radio-toca-a-dancar",
+     "nome": "Rádio Toca a Dançar",
+     "local": "Matosinhos",
+     "audio": "https://sp0.redeaudio.com:7086/stream"
+    },
+    {
+     "id": "radio-torre-de-moncorvo",
+     "nome": "Rádio Torre de Moncorvo",
+     "local": "Torre de Moncorvo",
+     "audio": "https://centova.radio.com.pt/proxy/534?mp=/stream"
+    },
+    {
+     "id": "radio-universitaria-do-minho",
+     "nome": "Rádio Universitária do Minho",
+     "local": "Braga",
+     "audio": "https://centova.radio.com.pt/proxy/558?mp=/stream"
+    },
+    {
+     "id": "radio-valdevez",
+     "nome": "Rádio Valdevez",
+     "local": "Arcos de Valdevez",
+     "audio": "https://centova.radio.com.pt/proxy/508?mp=/stream"
+    },
+    {
+     "id": "radio-vizela",
+     "nome": "Rádio Vizela",
+     "local": "Vizela",
+     "audio": "https://proxy-audio.ptisp.com:8100/stream"
+    },
+    {
+     "id": "radio-voz-do-marao",
+     "nome": "Rádio Voz do Marão",
+     "local": "Vila Real",
+     "audio": "https://radios.justweb.pt/8016/stream"
+    },
+    {
+     "id": "universidade-fm",
+     "nome": "Universidade FM",
+     "local": "Vila Real",
+     "audio": "https://centova.radio.com.pt/proxy/405?mp=/stream"
+    }
+   ]
+  },
+  {
+   "id": "centro",
+   "nome": "Centro",
+   "radios": [
+    {
+     "id": "91fm",
+     "nome": "91FM",
+     "local": "Óbidos",
+     "audio": "https://sp0.redeaudio.com/9878/stream"
+    },
+    {
+     "id": "97fm-radio-clube-de-pombal",
+     "nome": "97FM Rádio Clube de Pombal",
+     "local": "Pombal",
+     "audio": "https://centova.radio.com.pt/proxy/410?mp=/stream"
+    },
+    {
+     "id": "abc-portugal",
+     "nome": "ABC Portugal",
+     "local": "Leiria",
+     "audio": "https://centova.radio.com.pt/proxy/547?mp=/stream"
+    },
+    {
+     "id": "alive-fm",
+     "nome": "Alive FM",
+     "local": "Sátão",
+     "audio": "https://radios2.justweb.pt/8002/stream"
+    },
+    {
+     "id": "antena-livre-de-gouveia",
+     "nome": "Antena Livre de Gouveia",
+     "local": "Gouveia",
+     "audio": "https://centova.radio.com.pt/proxy/456?mp=/stream"
+    },
+    {
+     "id": "avfm",
+     "nome": "AVFM",
+     "local": "Ovar",
+     "audio": "https://uk2.streamingpulse.com/ssl/radioavfm"
+    },
+    {
+     "id": "bairrada-fm",
+     "nome": "Bairrada FM",
+     "local": "Águeda",
+     "audio": "https://sp0.redeaudio.com/8274/stream"
+    },
+    {
+     "id": "dao-digital",
+     "nome": "Dão Digital",
+     "local": "Mangualde",
+     "audio": "https://nl.digitalrm.pt:8206/stream"
+    },
+    {
+     "id": "estacao-diaria",
+     "nome": "Estação Diária",
+     "local": "Viseu",
+     "audio": "https://centova.radio.com.pt/proxy/430?mp=/stream"
+    },
+    {
+     "id": "meda-fm",
+     "nome": "Mêda FM",
+     "local": "Mêda",
+     "audio": "https://centova.radio.com.pt/proxy/493?mp=/stream"
+    },
+    {
+     "id": "paivense-fm",
+     "nome": "Paivense FM",
+     "local": "Castelo de Paiva",
+     "audio": "https://paivense.no-ip.info:8080/;stream/1"
+    },
+    {
+     "id": "radio-altitude",
+     "nome": "Rádio Altitude",
+     "local": "Guarda",
+     "audio": "https://centova.radio.com.pt/proxy/034?mp=/stream"
+    },
+    {
+     "id": "radio-benedita-fm",
+     "nome": "Rádio Benedita FM",
+     "local": "Alcobaça",
+     "audio": "https://centova.radio.com.pt/proxy/446?mp=/stream"
+    },
+    {
+     "id": "radio-botareu",
+     "nome": "Rádio Botaréu",
+     "local": "Águeda",
+     "audio": "https://sp0.redeaudio.com/8272/stream"
+    },
+    {
+     "id": "radio-caima-fm",
+     "nome": "Rádio Caima FM",
+     "local": "Vale de Cambra",
+     "audio": "https://stream.azfm.com/azfm"
+    },
+    {
+     "id": "radio-cister",
+     "nome": "Rádio Cister",
+     "local": "Alcobaça",
+     "audio": "https://centova.radio.com.pt/proxy/453?mp=/stream"
+    },
+    {
+     "id": "radio-clube-da-covilha",
+     "nome": "Rádio Clube da Covilhã",
+     "local": "Covilhã",
+     "audio": "https://centova.radio.com.pt/proxy/450?mp=/stream"
+    },
+    {
+     "id": "radio-clube-da-feira",
+     "nome": "Rádio Clube da Feira",
+     "local": "Santa Maria da Feira",
+     "audio": "https://centova.radio.com.pt/proxy/544?mp=/stream"
+    },
+    {
+     "id": "radio-clube-da-pampilhosa",
+     "nome": "Rádio Clube da Pampilhosa",
+     "local": "Mealhada",
+     "audio": "https://sp0.redeaudio.com:10977/stream"
+    },
+    {
+     "id": "radio-clube-de-armamar",
+     "nome": "Rádio Clube de Armamar",
+     "local": "Armamar",
+     "audio": "https://radios2.justweb.pt/8054/stream"
+    },
+    {
+     "id": "radio-clube-de-lamego",
+     "nome": "Rádio Clube de Lamego",
+     "local": "Lamego",
+     "audio": "https://stream.zeno.fm/9prct7k8h0hvv"
+    },
+    {
+     "id": "radio-clube-do-dao",
+     "nome": "Rádio Clube do Dão",
+     "local": "Viseu",
+     "audio": "https://sp0.redeaudio.com/8052/stream"
+    },
+    {
+     "id": "radio-condestavel",
+     "nome": "Rádio Condestável",
+     "local": "Sertã",
+     "audio": "https://centova.radio.com.pt/proxy/427?mp=/stream"
+    },
+    {
+     "id": "radio-cova-da-beira",
+     "nome": "Rádio Cova da Beira",
+     "local": "Fundão",
+     "audio": "https://centova.radio.com.pt/proxy/467?mp=/stream"
+    },
+    {
+     "id": "radio-dom-bosco-fm",
+     "nome": "Rádio Dom Bosco FM",
+     "local": "Lamego",
+     "audio": "https://stream.streamaudio.de:8000/radio-dom-bosco-fm"
+    },
+    {
+     "id": "radio-douro-nacional",
+     "nome": "Rádio Douro Nacional",
+     "local": "Lamego",
+     "audio": "https://sp0.redeaudio.com/9796/stream"
+    },
+    {
+     "id": "radio-elmo",
+     "nome": "Rádio Elmo",
+     "local": "Pinhel",
+     "audio": "https://centova.radio.com.pt/proxy/463?mp=/stream"
+    },
+    {
+     "id": "radio-escuro",
+     "nome": "Rádio Escuro",
+     "local": "Vila Nova de Paiva",
+     "audio": "https://nl.digitalrm.pt:8116/stream"
+    },
+    {
+     "id": "radio-f",
+     "nome": "Rádio F",
+     "local": "Guarda",
+     "audio": "https://centova.radio.com.pt/proxy/579?mp=/stream"
+    },
+    {
+     "id": "radio-flux",
+     "nome": "Rádio FLUX",
+     "local": "Castelo Branco",
+     "audio": "https://fluxmedia.radioca.st/stream/"
+    },
+    {
+     "id": "radio-foz-do-mondego",
+     "nome": "Rádio Foz do Mondego",
+     "local": "Figueira da Foz",
+     "audio": "https://nl.digitalrm.pt:8216/stream"
+    },
+    {
+     "id": "radio-fronteira",
+     "nome": "Rádio Fronteira",
+     "local": "Almeida",
+     "audio": "https://radios2.justweb.pt/8074/stream"
+    },
+    {
+     "id": "radio-imagem",
+     "nome": "Rádio Imagem",
+     "local": "Fornos de Algodres",
+     "audio": "https://sp0.redeaudio.com:10884/stream"
+    },
+    {
+     "id": "radio-jornal-do-centro",
+     "nome": "Rádio Jornal do Centro",
+     "local": "Viseu",
+     "audio": "https://sp0.redeaudio.com/9120/stream"
+    },
+    {
+     "id": "radio-lafoes-fm",
+     "nome": "Rádio Lafões FM",
+     "local": "São Pedro do Sul",
+     "audio": "https://sp0.redeaudio.com/9304/stream"
+    },
+    {
+     "id": "radio-limite",
+     "nome": "Rádio Limite",
+     "local": "Castro Daire",
+     "audio": "https://centova.radio.com.pt/proxy/408?mp=/stream"
+    },
+    {
+     "id": "radio-maiorca",
+     "nome": "Rádio Maiorca",
+     "local": "Figueira da Foz",
+     "audio": "https://nl.digitalrm.pt:8182/stream"
+    },
+    {
+     "id": "radio-monsanto",
+     "nome": "Rádio Monsanto",
+     "local": "Idanha-a-Nova",
+     "audio": "https://s9.yesstreaming.net:9029/stream"
+    },
+    {
+     "id": "radio-montemuro",
+     "nome": "Rádio Montemuro",
+     "local": "Cinfães",
+     "audio": "https://shoutcast.htt.pt:8060/radio.mp3"
+    },
+    {
+     "id": "radio-onda-azul",
+     "nome": "Rádio Onda Azul",
+     "local": "Viseu",
+     "audio": "https://ecmanager4.pro-fhi.net:1540/stream"
+    },
+    {
+     "id": "radio-popular-de-soure",
+     "nome": "Rádio Popular de Soure",
+     "local": "Soure",
+     "audio": "https://nl.digitalrm.pt:8072/stream"
+    },
+    {
+     "id": "radio-rci",
+     "nome": "Rádio RCI",
+     "local": "Viseu",
+     "audio": "https://nl.digitalrm.pt:8002/stream"
+    },
+    {
+     "id": "radio-regional-de-arouca",
+     "nome": "Rádio Regional de Arouca",
+     "local": "Arouca",
+     "audio": "https://centova.radio.com.pt/proxy/485?mp=/stream"
+    },
+    {
+     "id": "radio-regional-do-centro",
+     "nome": "Rádio Regional do Centro",
+     "local": "Coimbra",
+     "audio": "https://nl.digitalrm.pt:8030/stream"
+    },
+    {
+     "id": "radio-riba-tavora",
+     "nome": "Rádio Riba-Távora",
+     "local": "Moimenta da Beira",
+     "audio": "https://centova.radio.com.pt/proxy/542?mp=/stream"
+    },
+    {
+     "id": "radio-sintonia-feirense",
+     "nome": "Rádio Sintonia Feirense",
+     "local": "Santa Maria da Feira",
+     "audio": "https://radios2.justweb.pt/8084/stream"
+    },
+    {
+     "id": "radio-terra-nova",
+     "nome": "Rádio Terra Nova",
+     "local": "Ílhavo",
+     "audio": "https://centova.radio.com.pt/proxy/404?mp=/stream"
+    },
+    {
+     "id": "radio-universidade-de-coimbra",
+     "nome": "Rádio Universidade de Coimbra",
+     "local": "Coimbra",
+     "audio": "https://stream.ruc.pt/high"
+    },
+    {
+     "id": "radio-us-nelas",
+     "nome": "Rádio US Nelas",
+     "local": "Nelas",
+     "audio": "https://sp0.redeaudio.com/8054/stream"
+    },
+    {
+     "id": "radio-vfm",
+     "nome": "Rádio VFM",
+     "local": "Vouzela",
+     "audio": "https://cast.redewt.net/proxy/vfm/stream"
+    },
+    {
+     "id": "radio-viriato",
+     "nome": "Rádio Viriato",
+     "local": "Viseu",
+     "audio": "https://smartmedia.stmxp.net/8066/stream"
+    },
+    {
+     "id": "radio-voz-da-raia",
+     "nome": "Rádio Voz da Raia",
+     "local": "Penamacor",
+     "audio": "https://centova.radio.com.pt/proxy/557?mp=/stream"
+    },
+    {
+     "id": "radio-voz-da-ria",
+     "nome": "Rádio Voz da Ria",
+     "local": "Estarreja",
+     "audio": "https://centova.radio.com.pt/proxy/541?mp=/stream"
+    },
+    {
+     "id": "radio-voz-de-tarouca",
+     "nome": "Rádio Voz de Tarouca",
+     "local": "Tarouca",
+     "audio": "https://stream.zeno.fm/jeaj1r9drchvv"
+    },
+    {
+     "id": "rds-aveiro-coimbra",
+     "nome": "RDS Aveiro Coimbra",
+     "local": "Aveiro",
+     "audio": "https://s3.yesstreaming.net:7053/stream"
+    },
+    {
+     "id": "record-fm-leiria",
+     "nome": "Record FM, Leiria",
+     "local": "Leiria",
+     "audio": "https://nl.digitalrm.pt:8010/stream"
+    },
+    {
+     "id": "top-fm",
+     "nome": "Top FM",
+     "local": "Aveiro",
+     "audio": "https://radios3.justweb.pt/8012/stream"
+    }
+   ]
+  },
+  {
+   "id": "lisboa",
+   "nome": "Lisboa, Tejo e Setúbal",
+   "radios": [
+    {
+     "id": "cascais-fm-o-rock-da-linha",
+     "nome": "Cascais FM, O Rock da Linha",
+     "local": "Cascais",
+     "audio": "https://play.radioregional.pt:8220/stream/2/;/stream.mp3"
+    },
+    {
+     "id": "iris-fm",
+     "nome": "Iris FM",
+     "local": "Benavente",
+     "audio": "https://radios3.justweb.pt/8002/stream"
+    },
+    {
+     "id": "radio-quinta-do-conde",
+     "nome": "Rádio Quinta do Conde",
+     "local": "Sesimbra",
+     "audio": "https://sp0.redeaudio.com/8100/stream"
+    },
+    {
+     "id": "radio-amalia",
+     "nome": "Rádio Amália",
+     "local": "Lisboa",
+     "audio": "https://centova.radio.com.pt/proxy/496?mp=/stream"
+    },
+    {
+     "id": "radio-antena-livre",
+     "nome": "Rádio Antena Livre",
+     "local": "Abrantes",
+     "audio": "https://centova.radio.com.pt/proxy/571?mp=/stream"
+    },
+    {
+     "id": "radio-atalaia",
+     "nome": "Rádio Atalaia",
+     "local": "Lisboa",
+     "audio": "https://mpc.my-control-panel.eu/stream/radioatalaia"
+    },
+    {
+     "id": "radio-bonfim",
+     "nome": "Rádio Bonfim",
+     "local": "Santarém",
+     "audio": "https://stream2.soundflux.eu/8438/stream"
+    },
+    {
+     "id": "radio-clube-da-lourinha",
+     "nome": "Rádio Clube da Lourinhã",
+     "local": "Lourinhã",
+     "audio": "https://sp0.redeaudio.com:10975/stream"
+    },
+    {
+     "id": "radio-clube-de-colares",
+     "nome": "Rádio Clube de Colares",
+     "local": "Sintra",
+     "audio": "https://rs3.ptservidor.net/8012/live"
+    },
+    {
+     "id": "radio-clube-de-grandola",
+     "nome": "Rádio Clube de Grândola",
+     "local": "Grândola",
+     "audio": "https://centova.radio.com.pt/proxy/474?mp=/stream"
+    },
+    {
+     "id": "radio-do-concelho-de-mafra",
+     "nome": "Rádio do Concelho de Mafra",
+     "local": "Mafra",
+     "audio": "https://centova.radio.com.pt/proxy/551?mp=/stream"
+    },
+    {
+     "id": "radio-hertz",
+     "nome": "Rádio Hertz",
+     "local": "Tomar",
+     "audio": "https://radios2.justweb.pt/8042/stream"
+    },
+    {
+     "id": "radio-jornal-de-setubal",
+     "nome": "Rádio Jornal de Setúbal",
+     "local": "Setúbal",
+     "audio": "https://centova.radio.com.pt/proxy/421?mp=/stream"
+    },
+    {
+     "id": "radio-marginal",
+     "nome": "Rádio Marginal",
+     "local": "Lisboa",
+     "audio": "https://centova.radio.com.pt/proxy/499?mp=/stream"
+    },
+    {
+     "id": "radio-marinhais",
+     "nome": "Rádio Marinhais",
+     "local": "Salvaterra de Magos",
+     "audio": "https://radios.justweb.pt/8026/stream"
+    },
+    {
+     "id": "radio-medio-tejo",
+     "nome": "Rádio Médio Tejo",
+     "local": "Abrantes",
+     "audio": "https://stream.expandenarrativa.pt/radio"
+    },
+    {
+     "id": "radio-meo-music",
+     "nome": "Rádio MEO Music",
+     "local": "Lisboa",
+     "audio": "https://centova.radio.com.pt/proxy/495?mp=/stream"
+    },
+    {
+     "id": "radio-orbital",
+     "nome": "Rádio Orbital",
+     "local": "Lisboa",
+     "audio": "https://centova.radio.com.pt/proxy/401?mp=/stream"
+    },
+    {
+     "id": "radio-oxigenio",
+     "nome": "Rádio Oxigénio",
+     "local": "Lisboa",
+     "audio": "https://proic1.evspt.com/oxigenio_aac"
+    },
+    {
+     "id": "radio-radar",
+     "nome": "Rádio Radar",
+     "local": "Lisboa",
+     "audio": "https://proic1.evspt.com/radar_aac"
+    },
+    {
+     "id": "radio-sines",
+     "nome": "Rádio Sines",
+     "local": "Sines",
+     "audio": "https://sp0.redeaudio.com/9580/stream"
+    },
+    {
+     "id": "radio-tds-telefonia-do-sul",
+     "nome": "Rádio TDS, Telefonia do Sul",
+     "local": "Alcácer do Sal",
+     "audio": "https://sp0.redeaudio.com/9150/stream"
+    },
+    {
+     "id": "radio-ultra-fm",
+     "nome": "Rádio Ultra FM",
+     "local": "Lisboa",
+     "audio": "https://centova.radio.com.pt/proxy/506?mp=/stream"
+    },
+    {
+     "id": "radio-vida-fm",
+     "nome": "Rádio Vida FM",
+     "local": "Lisboa",
+     "audio": "https://centova.radio.com.pt/proxy/482?mp=/stream"
+    },
+    {
+     "id": "radio-voz-de-alenquer",
+     "nome": "Rádio Voz de Alenquer",
+     "local": "Alenquer",
+     "audio": "https://ec2.yesstreaming.net:3735/stream"
+    },
+    {
+     "id": "radio-voz-do-sorraia",
+     "nome": "Rádio Voz do Sorraia",
+     "local": "Coruche",
+     "audio": "https://centova.radio.com.pt/proxy/511?mp=/stream"
+    },
+    {
+     "id": "rca-ribatejo",
+     "nome": "RCA Ribatejo",
+     "local": "Santarém",
+     "audio": "https://stream2.soundflux.eu/8430/stream"
+    },
+    {
+     "id": "rcs",
+     "nome": "RCS",
+     "local": "Sintra",
+     "audio": "https://centova.radio.com.pt/proxy/445?mp=/stream"
+    },
+    {
+     "id": "rds",
+     "nome": "RDS",
+     "local": "Setúbal",
+     "audio": "https://s9.yesstreaming.net:7070/stream"
+    },
+    {
+     "id": "rds-oeste",
+     "nome": "RDS Oeste",
+     "local": "Lisboa",
+     "audio": "https://s9.yesstreaming.net:9033/stream"
+    },
+    {
+     "id": "res-fm",
+     "nome": "RES FM",
+     "local": "Santarém",
+     "audio": "https://stream2.soundflux.eu/8440/stream"
+    },
+    {
+     "id": "sesimbra-fm",
+     "nome": "Sesimbra FM",
+     "local": "Sesimbra",
+     "audio": "https://centova.radio.com.pt/proxy/444?mp=/stream"
+    },
+    {
+     "id": "superfm",
+     "nome": "SuperFM",
+     "audio": "https://play.radioregional.pt:8210/stream/2/;/stream.mp3"
+    },
+    {
+     "id": "tejo-radio-jornal",
+     "nome": "Tejo Rádio Jornal",
+     "local": "Santarém",
+     "audio": "https://centova.radio.com.pt/proxy/531?mp=/stream"
+    },
+    {
+     "id": "torres-novas-fm",
+     "nome": "Torres Novas FM",
+     "local": "Torres Novas",
+     "audio": "https://centova.radio.com.pt/proxy/475?mp=/stream"
+    }
+   ]
+  },
+  {
+   "id": "alentejo",
+   "nome": "Alentejo",
+   "radios": [
+    {
+     "id": "diana-fm",
+     "nome": "Diana FM",
+     "local": "Évora",
+     "audio": "https://centova.radio.com.pt/proxy/460?mp=/stream"
+    },
+    {
+     "id": "radio-borba",
+     "nome": "Rádio Borba",
+     "local": "Borba",
+     "audio": "https://centova.radio.com.pt/proxy/578?mp=/stream"
+    },
+    {
+     "id": "radio-campanario",
+     "nome": "Rádio Campanário",
+     "local": "Vila Viçosa",
+     "audio": "https://rs2.ptservidor.com/proxy/campanario?mp=/stream"
+    },
+    {
+     "id": "radio-campo-maior",
+     "nome": "Rádio Campo Maior",
+     "local": "Campo Maior",
+     "audio": "https://radios2.justweb.pt/8064/stream"
+    },
+    {
+     "id": "radio-castrense",
+     "nome": "Rádio Castrense",
+     "local": "Castro Verde",
+     "audio": "https://centova.radio.com.pt/proxy/431?mp=/stream"
+    },
+    {
+     "id": "radio-corval-alentejo",
+     "nome": "Rádio Corval Alentejo",
+     "local": "Reguengos de Monsaraz",
+     "audio": "https://centova.radio.com.pt/proxy/184?mp=/stream"
+    },
+    {
+     "id": "radio-elvas",
+     "nome": "Rádio Elvas",
+     "local": "Elvas",
+     "audio": "https://radios2.justweb.pt/8066/stream"
+    },
+    {
+     "id": "radio-granada-fm",
+     "nome": "Rádio Granada FM",
+     "local": "Vendas Novas",
+     "audio": "https://centova.radio.com.pt/proxy/549?mp=/stream"
+    },
+    {
+     "id": "radio-internacional-de-odemira",
+     "nome": "Rádio Internacional de Odemira",
+     "local": "Odemira",
+     "audio": "https://hts02.brascast.com:10476/live"
+    },
+    {
+     "id": "radio-mertola",
+     "nome": "Rádio Mértola",
+     "local": "Mértola",
+     "audio": "https://is.ntradio.pt/radiomer"
+    },
+    {
+     "id": "radio-nova-antena",
+     "nome": "Rádio Nova Antena",
+     "local": "Montemor-o-Novo",
+     "audio": "https://radios2.justweb.pt/8068/stream"
+    },
+    {
+     "id": "radio-pax",
+     "nome": "Rádio Pax",
+     "local": "Beja",
+     "audio": "https://centova.radio.com.pt/proxy/484?mp=/stream"
+    },
+    {
+     "id": "radio-planicie",
+     "nome": "Rádio Planície",
+     "local": "Moura",
+     "audio": "https://rs2.ptservidor.com/proxy/sebsoced?mp=/stream"
+    },
+    {
+     "id": "radio-portalegre",
+     "nome": "Rádio Portalegre",
+     "local": "Portalegre",
+     "audio": "https://centova.radio.com.pt/proxy/492?mp=/stream"
+    },
+    {
+     "id": "radio-telefonia-do-alentejo",
+     "nome": "Rádio Telefonia do Alentejo",
+     "local": "Évora",
+     "audio": "https://nl.digitalrm.pt:8046/stream"
+    },
+    {
+     "id": "radio-vidigueira",
+     "nome": "Rádio Vidigueira",
+     "local": "Vidigueira",
+     "audio": "https://centova.radio.com.pt/proxy/567?mp=/stream"
+    },
+    {
+     "id": "radio-voz-da-planicie",
+     "nome": "Rádio Voz da Planície",
+     "local": "Beja",
+     "audio": "https://rs2.ptservidor.com/proxy/vozdapla?mp=/stream"
+    },
+    {
+     "id": "singa-fm",
+     "nome": "Singa FM",
+     "local": "Ferreira do Alentejo",
+     "audio": "https://centova.radio.com.pt/proxy/487?mp=/stream"
+    },
+    {
+     "id": "tla-radio",
+     "nome": "TLA Rádio",
+     "local": "Aljustrel",
+     "audio": "https://centova.radio.com.pt/proxy/545?mp=/stream"
+    }
+   ]
+  },
+  {
+   "id": "algarve",
+   "nome": "Algarve",
+   "radios": [
+    {
+     "id": "alvor-fm",
+     "nome": "Alvor FM",
+     "local": "Portimão",
+     "audio": "https://centova.radio.com.pt/proxy/469?mp=/stream"
+    },
+    {
+     "id": "cool-fm",
+     "nome": "Cool FM",
+     "local": "Albufeira",
+     "audio": "https://cool-fm.link/listen/stream/live.mp3"
+    },
+    {
+     "id": "go-algarve-radio",
+     "nome": "Go Algarve Radio",
+     "audio": "https://eu4.fastcast4u.com/proxy/goalgarveradio1/stream"
+    },
+    {
+     "id": "radio-gilao",
+     "nome": "Rádio Gilão",
+     "local": "Tavira",
+     "audio": "https://centova.radio.com.pt/proxy/440?mp=/stream"
+    },
+    {
+     "id": "radio-horizonte-algarve",
+     "nome": "Rádio Horizonte Algarve",
+     "local": "Tavira",
+     "audio": "https://centova.radio.com.pt/proxy/458?mp=/stream"
+    },
+    {
+     "id": "radio-lagoa",
+     "nome": "Rádio Lagoa",
+     "local": "Lagoa",
+     "audio": "https://centova.radio.com.pt/proxy/488?mp=/stream"
+    },
+    {
+     "id": "radio-portimao",
+     "nome": "Rádio Portimão",
+     "local": "Portimão",
+     "audio": "https://sp0.redeaudio.com/9440/stream"
+    },
+    {
+     "id": "rds-algarve",
+     "nome": "RDS Algarve",
+     "local": "Faro",
+     "audio": "https://s9.yesstreaming.net:9070/stream"
+    },
+    {
+     "id": "record-fm-algarve",
+     "nome": "Record FM, Algarve",
+     "audio": "https://nl.digitalrm.pt:8020/stream"
+    },
+    {
+     "id": "rua-fm-radio-universitaria-do-algarve",
+     "nome": "RUA FM, Rádio Universitária do Algarve",
+     "local": "Faro",
+     "audio": "https://centova.radio.com.pt/proxy/037?mp=/stream"
+    },
+    {
+     "id": "total-fm",
+     "nome": "Total FM",
+     "local": "Faro",
+     "audio": "https://eu57-sonic.instainternet.com/8068/stream"
+    }
+   ]
+  },
+  {
+   "id": "acores",
+   "nome": "Açores",
+   "radios": [
+    {
+     "id": "antena-1-acores",
+     "nome": "Antena 1 Açores",
+     "audio": "https://radiocast.rtp.pt/antena1acores80a.mp3"
+    },
+    {
+     "id": "antena-nove",
+     "nome": "Antena Nove",
+     "local": "Faial",
+     "audio": "https://centova.radio.com.pt/proxy/565?mp=/stream"
+    },
+    {
+     "id": "radio-atlantida",
+     "nome": "Rádio Atlântida",
+     "local": "São Miguel",
+     "audio": "https://cast1.lunabroadcasting.net/listen/atlantida/radio.mp3"
+    },
+    {
+     "id": "radio-azores-high",
+     "nome": "Rádio Azores High",
+     "audio": "https://sp0.redeaudio.com/8062/stream"
+    },
+    {
+     "id": "radio-clube-asas-do-atlantico",
+     "nome": "Rádio Clube Asas do Atlântico",
+     "local": "Santa Maria",
+     "audio": "https://centova.radio.com.pt/proxy/538?mp=/stream"
+    },
+    {
+     "id": "radio-clube-de-angra",
+     "nome": "Rádio Clube de Angra",
+     "local": "Terceira",
+     "audio": "https://nl.digitalrm.pt:8104/stream"
+    },
+    {
+     "id": "radio-de-sao-miguel",
+     "nome": "Rádio de São Miguel",
+     "local": "São Miguel",
+     "audio": "https://nl.digitalrm.pt:8140/stream"
+    },
+    {
+     "id": "radio-faial",
+     "nome": "Rádio Faial",
+     "local": "Faial",
+     "audio": "https://rs2.ptservidor.com/proxy/ruimanue/live"
+    },
+    {
+     "id": "radio-horizonte-acores",
+     "nome": "Rádio Horizonte Açores",
+     "local": "Terceira",
+     "audio": "https://horizonte-radiohorizonte.radioca.st/stream"
+    },
+    {
+     "id": "radio-pico",
+     "nome": "Rádio Pico",
+     "local": "Pico",
+     "audio": "https://centova.radio.com.pt/proxy/420?mp=/stream"
+    },
+    {
+     "id": "tsf-acores",
+     "nome": "TSF Açores",
+     "audio": "https://centova.radio.com.pt/proxy/243?mp=/stream"
+    }
+   ]
+  },
+  {
+   "id": "madeira",
+   "nome": "Madeira",
+   "radios": [
+    {
+     "id": "antena-1-madeira",
+     "nome": "Antena 1 Madeira",
+     "audio": "https://radiocast.rtp.pt/antena1madeira80a.mp3"
+    },
+    {
+     "id": "antena-3-madeira",
+     "nome": "Antena 3 Madeira",
+     "audio": "https://radiocast.rtp.pt/antena3madeira80a.mp3"
+    },
+    {
+     "id": "posto-emissor-do-funchal-canal-1",
+     "nome": "Posto Emissor do Funchal, canal 1",
+     "local": "Funchal",
+     "audio": "https://centova.radio.com.pt/proxy/422?mp=/stream"
+    },
+    {
+     "id": "posto-emissor-do-funchal-canal-2",
+     "nome": "Posto Emissor do Funchal, canal 2",
+     "local": "Funchal",
+     "audio": "https://centova.radio.com.pt/proxy/426?mp=/stream"
+    },
+    {
+     "id": "radio-calheta",
+     "nome": "Rádio Calheta",
+     "local": "Calheta",
+     "audio": "https://player.radiocalheta.pt/listen/radiocalheta/live"
+    },
+    {
+     "id": "radio-clube-alt",
+     "nome": "Rádio Clube Alt",
+     "audio": "https://radio.casiv.pt/8028/stream.mp3"
+    },
+    {
+     "id": "radio-clube-madeira",
+     "nome": "Rádio Clube Madeira",
+     "audio": "https://audio.serv.pt/8020/stream.mp3"
+    },
+    {
+     "id": "radio-festival-madeira",
+     "nome": "Rádio Festival Madeira",
+     "audio": "https://audio.serv.pt/8012/stream.mp3"
+    },
+    {
+     "id": "radio-jm",
+     "nome": "Rádio JM",
+     "local": "Funchal",
+     "audio": "https://radios3.justweb.pt/8014/stream"
+    },
+    {
+     "id": "radio-palmeira",
+     "nome": "Rádio Palmeira",
+     "audio": "https://audio.serv.pt/8018/stream.mp3"
+    },
+    {
+     "id": "radio-popular-da-madeira",
+     "nome": "Rádio Popular da Madeira",
+     "local": "Câmara de Lobos",
+     "audio": "https://audio.serv.pt/8008/stream.mp3"
+    },
+    {
+     "id": "radio-praia",
+     "nome": "Rádio Praia",
+     "local": "Porto Santo",
+     "audio": "https://centova.radio.com.pt/proxy/548?mp=/stream"
+    },
+    {
+     "id": "radio-sol-madeira",
+     "nome": "Rádio Sol Madeira",
+     "audio": "https://audio.serv.pt/8010/stream.mp3"
+    },
+    {
+     "id": "radio-zarco",
+     "nome": "Rádio Zarco",
+     "audio": "https://audio.serv.pt/8014/stream.mp3"
+    },
+    {
+     "id": "tsf-madeira",
+     "nome": "TSF Madeira",
+     "local": "Funchal",
+     "audio": "https://centova.radio.com.pt/proxy/470?mp=/stream"
+    }
+   ]
+  },
+  {
+   "id": "internet",
+   "nome": "Só na internet",
+   "radios": [
+    {
+     "id": "76-8-oceano-pacifico",
+     "nome": "76.8 Oceano Pacífico",
+     "audio": "https://cp-1.owh.radio.br/listen/owh_s35225/radio-mp3"
+    },
+    {
+     "id": "80-rock",
+     "nome": "80 Rock",
+     "audio": "https://rs2.ptservidor.com:2199/proxy/febrites?mp=/stream"
+    },
+    {
+     "id": "acucar-fm",
+     "nome": "Açúcar FM",
+     "audio": "https://sp0.redeaudio.com/8066/stream"
+    },
+    {
+     "id": "afrobeat-radio",
+     "nome": "AfroBeat Radio",
+     "audio": "https://smartmedia.stmxp.net/8068/stream"
+    },
+    {
+     "id": "alternativa-radio",
+     "nome": "Alternativa Rádio",
+     "audio": "https://sp0.redeaudio.com/9870/stream"
+    },
+    {
+     "id": "cantinho-dos-emigrantes",
+     "nome": "Cantinho dos Emigrantes",
+     "audio": "https://cast.redewt.net:9825/stream"
+    },
+    {
+     "id": "classic-rock-portugal",
+     "nome": "Classic Rock Portugal",
+     "audio": "https://online.classicrock.pt/stream"
+    },
+    {
+     "id": "costa-verde-radio",
+     "nome": "Costa Verde Radio",
+     "audio": "https://sonic1.transmissaodigital.com/8062/stream"
+    },
+    {
+     "id": "dance-mix-radio",
+     "nome": "Dance Mix Radio",
+     "audio": "https://stream.zeno.fm/0tc6vdd57p8uv"
+    },
+    {
+     "id": "esr-east-side-radio",
+     "nome": "ESR, East Side Radio",
+     "local": "Lisboa",
+     "audio": "https://ice.ether.esr.li/esr-ch1.aac"
+    },
+    {
+     "id": "evora-flash",
+     "nome": "Évora Flash",
+     "audio": "https://stream3.svrdedicado.org/8212/stream"
+    },
+    {
+     "id": "europa-web-radio",
+     "nome": "Europa Web Rádio",
+     "audio": "https://rs2.ptservidor.com/proxy/jose1238?mp=/stream"
+    },
+    {
+     "id": "futura-radio-de-autor",
+     "nome": "Futura, Rádio de Autor",
+     "local": "Lisboa",
+     "audio": "https://s4.radio.co/s7e7b6c165/listen"
+    },
+    {
+     "id": "luna-fm-latino",
+     "nome": "Luna FM Latino",
+     "audio": "https://cast1.lunabroadcasting.net/hls/lunalatina/aac_hifi.m3u8"
+    },
+    {
+     "id": "metalon-the-heavy",
+     "nome": "MetalON, The Heavy",
+     "audio": "https://radiometalon.com/radio/8000/radio.mp3"
+    },
+    {
+     "id": "metalon-the-brutal",
+     "nome": "MetalON, The Brutal",
+     "audio": "https://radiometalon.com/listen/radio_metal_on_the_brutal/radio.mp3"
+    },
+    {
+     "id": "metalon-the-thrasher",
+     "nome": "MetalON, The Thrasher",
+     "audio": "https://radiometalon.com/listen/radio_metal_on_the_thrasher/radio.mp3"
+    },
+    {
+     "id": "metalon-toxic",
+     "nome": "MetalON, Toxic",
+     "audio": "https://radiometalon.com/listen/radio_metal_on_toxic/radio.mp3"
+    },
+    {
+     "id": "mfm",
+     "nome": "MFM",
+     "local": "Porto",
+     "audio": "https://radios.justweb.pt/8074/stream"
+    },
+    {
+     "id": "mrr-manitu-rock-radio",
+     "nome": "MRR, Manitu Rock Radio",
+     "audio": "https://radio.streemlion.com:4515/stream"
+    },
+    {
+     "id": "nitfm",
+     "nome": "NiTfm",
+     "audio": "https://sp0.redeaudio.com/8028/stream"
+    },
+    {
+     "id": "noite-fm",
+     "nome": "Noite FM",
+     "audio": "https://servidor.noite.pt:9002/stream"
+    },
+    {
+     "id": "ntr-network-radio",
+     "nome": "NTR, Network Radio",
+     "audio": "https://is.ntradio.pt/ntr"
+    },
+    {
+     "id": "on-fm",
+     "nome": "ON FM",
+     "audio": "https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8"
+    },
+    {
+     "id": "portugal-e-uma-paixao",
+     "nome": "Portugal é uma Paixão",
+     "audio": "https://listen.radioking.com/radio/158983/stream/199828"
+    },
+    {
+     "id": "pousaflores-radio",
+     "nome": "Pousaflores Rádio",
+     "audio": "https://listen.nobexradio.com/station_pousafloresrdio"
+    },
+    {
+     "id": "r80",
+     "nome": "R80",
+     "audio": "https://cast1.lunabroadcasting.net/listen/r80/radio.mp3"
+    },
+    {
+     "id": "radialistas-de-viseu",
+     "nome": "Radialistas de Viseu",
+     "local": "Viseu",
+     "audio": "https://stream.zeno.fm/77r7ufhaz98uv"
+    },
+    {
+     "id": "radio-agita",
+     "nome": "Rádio Agita",
+     "audio": "https://listen.radioking.com/radio/505570/stream/563098"
+    },
+    {
+     "id": "radio-amor-portugal",
+     "nome": "Rádio Amor Portugal",
+     "audio": "https://stream.radioamorportugal.com:8443/rap.mp3"
+    },
+    {
+     "id": "radio-blog",
+     "nome": "Rádio Blog",
+     "audio": "https://usa15.fastcast4u.com/proxy/radioblog?mp=/1"
+    },
+    {
+     "id": "radio-braga",
+     "nome": "Rádio Braga",
+     "local": "Braga",
+     "audio": "https://stream.zeno.fm/msb59desrp8uv"
+    },
+    {
+     "id": "radio-canal-fm",
+     "nome": "Rádio Canal FM",
+     "audio": "https://centova.radio.com.pt/proxy/466?mp=/stream"
+    },
+    {
+     "id": "radio-cantinho-da-madeira",
+     "nome": "Rádio Cantinho da Madeira",
+     "audio": "https://servidor16-3.brlogic.com:7150/live"
+    },
+    {
+     "id": "radio-canto-da-musica-portuguesa",
+     "nome": "Rádio Canto da Música Portuguesa",
+     "audio": "https://server.vendaslotus.pt/8024/stream"
+    },
+    {
+     "id": "radio-despertar",
+     "nome": "Rádio Despertar",
+     "audio": "https://stream.zeno.fm/fx5n4m0xkwzuv"
+    },
+    {
+     "id": "radio-do-folclore-portugues",
+     "nome": "Rádio do Folclore Português",
+     "audio": "https://sonic.servsonic.com/8012/stream"
+    },
+    {
+     "id": "radio-draft",
+     "nome": "Rádio DRAFT",
+     "audio": "https://eu8.fastcast4u.com/proxy/radiodraft/stream"
+    },
+    {
+     "id": "radio-echo-portugal",
+     "nome": "Rádio Echo Portugal",
+     "audio": "https://stream.zeno.fm/s9bwyczq6tzuv"
+    },
+    {
+     "id": "radio-entermedia",
+     "nome": "Rádio EnterMedia",
+     "audio": "https://radio.radioentermedia.com/listen/entermedia/radio.mp3"
+    },
+    {
+     "id": "radio-estrela-do-minho",
+     "nome": "Rádio Estrela do Minho",
+     "audio": "https://iguana.tejo.pro/8020/stream"
+    },
+    {
+     "id": "radio-fado-de-coimbra",
+     "nome": "Rádio Fado de Coimbra",
+     "local": "Coimbra",
+     "audio": "https://nl.digitalrm.pt:8048/stream"
+    },
+    {
+     "id": "radio-fixe",
+     "nome": "Rádio Fixe",
+     "audio": "https://stream.zeno.fm/alysf0nfgirvv"
+    },
+    {
+     "id": "radio-folclore-portugal",
+     "nome": "Rádio Folclore Portugal",
+     "audio": "https://sonic.servsonic.com:7002/stream"
+    },
+    {
+     "id": "radio-freguesia-de-belem",
+     "nome": "Rádio Freguesia de Belém",
+     "local": "Lisboa",
+     "audio": "https://s2.radio.co/s0ddea4a53/listen"
+    },
+    {
+     "id": "radio-genial",
+     "nome": "Rádio Genial",
+     "audio": "https://emissao.radiogenial.com/ao-vivo.mp3"
+    },
+    {
+     "id": "radio-ideias",
+     "nome": "Rádio Ideias",
+     "audio": "https://is.ntradio.pt/ideias"
+    },
+    {
+     "id": "radio-jornal-fm",
+     "nome": "Rádio Jornal FM",
+     "audio": "https://radios.justweb.pt/8032/stream"
+    },
+    {
+     "id": "radio-linear",
+     "nome": "Rádio Linear",
+     "audio": "https://nl.digitalrm.pt:8184/stream"
+    },
+    {
+     "id": "radio-lumena",
+     "nome": "Rádio Lumena",
+     "audio": "https://rs2.ptservidor.com/proxy/cooperat1?mp=/stream"
+    },
+    {
+     "id": "radio-manchete",
+     "nome": "Rádio Manchete",
+     "audio": "https://radios.justweb.pt/8008/stream"
+    },
+    {
+     "id": "radio-melodias-de-amor",
+     "nome": "Rádio Melodias de Amor",
+     "audio": "https://sonicpanel.oficialserver.com/8020/stream"
+    },
+    {
+     "id": "radio-miudos",
+     "nome": "Rádio Miúdos",
+     "audio": "https://s5.radio.co/s9c516a065/listen"
+    },
+    {
+     "id": "radio-monte-carmelo",
+     "nome": "Rádio Monte Carmelo",
+     "audio": "https://rs2.ptservidor.com/proxy/ordemdos?mp=/stream"
+    },
+    {
+     "id": "radio-motard-fm",
+     "nome": "Rádio Motard FM",
+     "audio": "https://sp0.redeaudio.com/8096/stream"
+    },
+    {
+     "id": "radio-movimento",
+     "nome": "Rádio Movimento",
+     "audio": "https://stream.rcast.net/61025"
+    },
+    {
+     "id": "radio-mundial-fm",
+     "nome": "Rádio Mundial FM",
+     "audio": "https://sp0.redeaudio.com/8164/stream"
+    },
+    {
+     "id": "radio-musgo",
+     "nome": "Rádio Musgo",
+     "audio": "https://stream.radiomusgo.com/main"
+    },
+    {
+     "id": "radio-musica-do-coracao",
+     "nome": "Rádio Música do Coração",
+     "audio": "https://server.vendaslotus.pt/8014/stream"
+    },
+    {
+     "id": "radio-noar",
+     "nome": "Rádio NoAr",
+     "audio": "https://radios.justweb.pt/8034/stream"
+    },
+    {
+     "id": "radio-onbouge",
+     "nome": "Rádio OnBouge",
+     "audio": "https://onbouge.eu/flux/onbouge-pt.mp3"
+    },
+    {
+     "id": "radio-palavra-antiga",
+     "nome": "Rádio Palavra Antiga",
+     "audio": "https://radio.palavraantiga.org/listen/palavraantiga/radio.mp3"
+    },
+    {
+     "id": "radio-perlepia",
+     "nome": "Rádio Perlépia",
+     "audio": "https://radio.nitro-server.uk/listen/rdioperlpia/radio.mp3"
+    },
+    {
+     "id": "radio-pop-lusa",
+     "nome": "Rádio Pop Lusa",
+     "audio": "https://stream.zeno.fm/c6cpwp17n0quv"
+    },
+    {
+     "id": "radio-portugal-news-fm",
+     "nome": "Rádio Portugal News FM",
+     "audio": "https://stream.zeno.fm/7h57ce07ec9uv"
+    },
+    {
+     "id": "radio-quantica",
+     "nome": "Rádio Quântica",
+     "local": "Lisboa",
+     "audio": "https://libretime.radioquantica.com/main.mp3"
+    },
+    {
+     "id": "radio-rcp-var",
+     "nome": "Rádio RCP-VAR",
+     "local": "França",
+     "audio": "https://sonic.servsonic.com/8028/stream"
+    },
+    {
+     "id": "radio-regional",
+     "nome": "Rádio Regional",
+     "audio": "https://play.radioregional.pt/stream/1/"
+    },
+    {
+     "id": "radio-saudade",
+     "nome": "Rádio Saudade",
+     "audio": "https://nl.digitalrm.pt:8068/stream"
+    },
+    {
+     "id": "radio-sempre-alegre",
+     "nome": "Rádio Sempre Alegre",
+     "audio": "https://stream.zenolive.com/af3em5gbm0quv"
+    },
+    {
+     "id": "radio-senior-da-pampilhosa",
+     "nome": "Rádio Sénior da Pampilhosa",
+     "audio": "https://sp0.redeaudio.com/8198/stream"
+    },
+    {
+     "id": "radio-sonho-lindo",
+     "nome": "Rádio Sonho Lindo",
+     "audio": "https://tonyvendas.top/8506/stream"
+    },
+    {
+     "id": "radio-sons-de-casa",
+     "nome": "Rádio Sons de Casa",
+     "audio": "https://eu8.fastcast4u.com/proxy/jotajss?mp=/1"
+    },
+    {
+     "id": "radio-surpresa",
+     "nome": "Rádio Surpresa",
+     "local": "Aveiro",
+     "audio": "https://stream.zeno.fm/plbns1nfuhavv"
+    },
+    {
+     "id": "radio-tagide",
+     "nome": "Rádio Tágide",
+     "audio": "https://azuracast.rhoster.pt/listen/radio_tagide/radio.mp3"
+    },
+    {
+     "id": "radio-the-mic-707",
+     "nome": "Rádio The Mic 707",
+     "audio": "https://cp-1.owh.radio.br/listen/owh_s35813/radio-mp3"
+    },
+    {
+     "id": "radio-top-love",
+     "nome": "Rádio Top Love",
+     "audio": "https://sp0.redeaudio.com/radiotoplove24/stream"
+    },
+    {
+     "id": "radio-tuganet",
+     "nome": "Rádio TugaNet",
+     "audio": "https://ssl.stmxp.net:8006/stream"
+    },
+    {
+     "id": "radio-uniao",
+     "nome": "Rádio União",
+     "audio": "https://sp0.redeaudio.com/8204/stream"
+    },
+    {
+     "id": "radio-xl-fm",
+     "nome": "Rádio XL FM",
+     "audio": "https://radios.justweb.pt/8002/stream"
+    },
+    {
+     "id": "rds-fado",
+     "nome": "RDS Fado",
+     "audio": "https://s9.yesstreaming.net:9058/stream"
+    },
+    {
+     "id": "rds-popular",
+     "nome": "RDS Popular",
+     "audio": "https://s9.yesstreaming.net:9062/stream"
+    },
+    {
+     "id": "rds-romantica",
+     "nome": "RDS Romântica",
+     "audio": "https://s9.yesstreaming.net:9066/stream"
+    },
+    {
+     "id": "recanto-da-dama",
+     "nome": "Recanto da Dama",
+     "audio": "https://sonic.servsonic.com/8036/stream"
+    },
+    {
+     "id": "rewind-2000-s",
+     "nome": "REWIND 2000's",
+     "local": "Lisboa",
+     "audio": "https://2000.streeemer.com/listen/2000s/radio.aac"
+    },
+    {
+     "id": "rock-pirata",
+     "nome": "Rock Pirata",
+     "audio": "https://radio.softshell-octatonic.ts.net/stream"
+    },
+    {
+     "id": "sempre-noar",
+     "nome": "Sempre NoAr",
+     "local": "Viseu",
+     "audio": "https://stream.zeno.fm/x6s194sq4ehvv"
+    },
+    {
+     "id": "the-vibe",
+     "nome": "The VIBE",
+     "local": "Castelo Branco",
+     "audio": "https://radio.vibe.pt/stream"
+    },
+    {
+     "id": "tugafm",
+     "nome": "TugaFM",
+     "audio": "https://stream.zeno.fm/sy89zzvs0rquv"
+    },
+    {
+     "id": "web-radio-apollo",
+     "nome": "Web Rádio Apollo",
+     "local": "Viseu",
+     "audio": "https://smartmedia.stmxp.net/8048/stream"
+    },
+    {
+     "id": "web-radio-figueiro",
+     "nome": "Web Rádio Figueiró",
+     "audio": "https://rs2.ptservidor.com/proxy/orlando?mp=/stream"
+    },
+    {
+     "id": "web-radio-portugal-online",
+     "nome": "Web Rádio Portugal Online",
+     "audio": "https://sp0.redeaudio.com/9838/stream"
+    },
+    {
+     "id": "web-radio-voz-de-queimada",
+     "nome": "Web Rádio Voz de Queimada",
+     "local": "Armamar",
+     "audio": "https://spaudio.servers.pt/8010/stream"
+    },
+    {
+     "id": "wonder-80-s",
+     "nome": "Wonder 80's",
+     "local": "Lisboa",
+     "audio": "https://80.streeemer.com/listen/80s/radio.mp3"
+    },
+    {
+     "id": "yeye-radio",
+     "nome": "YÉYÉ Rádio",
+     "audio": "https://s4.radio.co/s32bfb521e/listen"
+    }
+   ]
+  }
+ ]
+}
