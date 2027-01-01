@@ -94,6 +94,18 @@ Gera o `catalogo-v2.json`: o mesmo catálogo (com `"versao": 2`) e, em cada prog
 
 Versão de 2026-11-14: 822 programas, todos com descrição; 464 com pessoas.
 
+## Lista pessoal (`catalogo-pessoal.json`)
+
+Os programas da RTP (Antena 1, 2 e 3, RDP África, RDP Internacional, Rádio Zig Zag e RTP), no formato da versão 2. Ficam à parte porque os termos da RTP só autorizam uso pessoal: só a versão pessoal da app lê este ficheiro. Uma versão da app para a Play Store não o pode usar.
+
+```
+python3 ultimo.py catalogo-pessoal.json
+python3 v2.py catalogo-pessoal.json catalogo-pessoal.json
+python3 verificar.py catalogo-pessoal.json
+```
+
+Versão de 2027-01-01: 406 programas de 7 fontes, todos verificados; 134 com episódios nos últimos 90 dias.
+
 ## Verificar o catálogo
 
 ```
